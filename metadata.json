@@ -1,0 +1,8 @@
+{
+  "name": "Real Estate Price Predictor & Investment Analyzer",
+  "description": "Predict property prices at the locality level, project investment returns, score deals, and analyze future appreciation with an interactive drawn-circle map interface and AI-powered investment audits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
